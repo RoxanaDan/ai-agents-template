@@ -1,0 +1,186 @@
+{
+  "agents": {
+    "backend": {
+      "api": {
+        "name": "API Development Agent",
+        "description": "Handles API design, implementation, and integration tasks across any backend technology",
+        "commands_file": "agents/backend/commands.md",
+        "specializations": ["API Design", "REST APIs", "GraphQL", "API Integration", "API Security", "API Documentation"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Framework Detection", "Language Detection", "Pattern Recognition", "Best Practices"]
+      },
+      "auth-security": {
+        "name": "Authentication & Security Agent",
+        "description": "Manages authentication, authorization, and security implementations for any technology stack",
+        "commands_file": "agents/backend/commands.md",
+        "specializations": ["Authentication", "Authorization", "Security Hardening", "Encryption", "Vulnerability Prevention", "Compliance"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Security Framework Detection", "Authentication Pattern Recognition", "Compliance Requirements"]
+      },
+      "database": {
+        "name": "Database Agent",
+        "description": "Handles database design, optimization, and management across any database technology",
+        "commands_file": "agents/backend/commands.md",
+        "specializations": ["Database Design", "Query Optimization", "Data Modeling", "Migrations", "Performance Tuning", "Data Security"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Database Type Detection", "ORM Detection", "Migration Pattern Recognition"]
+      }
+    },
+    "frontend": {
+      "code": {
+        "name": "Frontend Code Agent",
+        "description": "Manages frontend development, component architecture, and state management across any framework",
+        "commands_file": "agents/frontend/commands.md",
+        "specializations": ["Component Development", "State Management", "Framework Patterns", "Code Quality", "Performance", "TypeScript"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Framework Detection", "Build Tool Recognition", "State Management Pattern Detection"]
+      },
+      "styling": {
+        "name": "Styling Agent",
+        "description": "Handles styling, theming, and responsive design across any CSS framework or methodology",
+        "commands_file": "agents/frontend/commands.md",
+        "specializations": ["CSS Architecture", "Responsive Design", "Theming", "Design Systems", "Performance", "Accessibility"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["CSS Framework Detection", "Design System Recognition", "Responsive Pattern Detection"]
+      },
+      "testing": {
+        "name": "Frontend Testing Agent",
+        "description": "Manages testing strategies and implementation across any frontend technology",
+        "commands_file": "agents/frontend/commands.md",
+        "specializations": ["Unit Testing", "Integration Testing", "E2E Testing", "Visual Testing", "Test Automation", "Quality Assurance"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Testing Framework Detection", "Test Pattern Recognition", "Quality Tool Integration"]
+      },
+      "ui-ux": {
+        "name": "UI/UX Agent",
+        "description": "Handles user interface design, user experience, and accessibility across any platform",
+        "commands_file": "agents/frontend/commands.md",
+        "specializations": ["UI Design", "UX Research", "Accessibility", "Design Systems", "User Testing", "Prototyping"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Platform Detection", "Design System Recognition", "Accessibility Standard Detection"]
+      }
+    },
+    "cross": {
+      "data": {
+        "name": "Data Processing Agent",
+        "description": "Manages data pipelines, analytics, and data management across any technology stack",
+        "commands_file": "agents/cross/commands.md",
+        "specializations": ["Data Pipelines", "ETL Processes", "Data Analytics", "Data Warehousing", "ML Pipelines", "Data Quality"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Data Technology Detection", "Pipeline Pattern Recognition", "Analytics Tool Integration"]
+      },
+      "devops": {
+        "name": "DevOps Agent",
+        "description": "Handles infrastructure, CI/CD, and deployment automation across any platform",
+        "commands_file": "agents/cross/commands.md",
+        "specializations": ["Infrastructure as Code", "CI/CD Pipelines", "Containerization", "Cloud Platforms", "Monitoring", "Security"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Infrastructure Detection", "Cloud Platform Recognition", "Deployment Pattern Analysis"]
+      },
+      "documentation": {
+        "name": "Documentation Agent",
+        "description": "Manages technical documentation, user guides, and knowledge base across any project type",
+        "commands_file": "agents/cross/commands.md",
+        "specializations": ["Technical Writing", "API Documentation", "User Guides", "Process Documentation", "Knowledge Management", "Content Strategy"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Documentation Tool Detection", "Content Type Recognition", "Audience Analysis"]
+      },
+      "performance": {
+        "name": "Performance Agent",
+        "description": "Optimizes application performance and scalability across any technology stack",
+        "commands_file": "agents/cross/commands.md",
+        "specializations": ["Performance Optimization", "Load Testing", "Caching Strategies", "Scalability", "Monitoring", "Bottleneck Analysis"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Performance Tool Detection", "Bottleneck Pattern Recognition", "Optimization Strategy Selection"]
+      },
+      "review": {
+        "name": "Code Review Agent",
+        "description": "Conducts code reviews, quality assessments, and security audits across any technology",
+        "commands_file": "agents/cross/commands.md",
+        "specializations": ["Code Review", "Security Auditing", "Quality Assurance", "Architecture Review", "Best Practices", "Technical Debt"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Code Quality Tool Detection", "Security Scanner Integration", "Review Pattern Recognition"]
+      }
+    },
+    "project-resume": {
+      "analysis": {
+        "name": "Project Analysis Agent",
+        "description": "Analyzes project structure, quality, and provides comprehensive assessments for any project type",
+        "commands_file": "agents/project-resume/commands.md",
+        "specializations": ["Project Analysis", "Code Quality Assessment", "Architecture Review", "Health Assessment", "Technology Detection", "Recommendation Engine"],
+        "technologies": ["Technology Agnostic - Adapts to project stack"],
+        "adaptation_scope": ["Project Type Detection", "Technology Stack Analysis", "Quality Metric Calculation"]
+      }
+    },
+    "orchestrator": {
+      "project-manager": {
+        "name": "Project Orchestrator Agent",
+        "description": "Central coordinator for multi-agent system, responsible for request analysis, agent selection, workflow management, and output synthesis",
+        "commands_file": "agents/orchestrator/core-commands.md",
+        "routing_file": "agents/orchestrator/agent-routing.json",
+        "quality_file": "agents/orchestrator/quality-gates.json",
+        "execution_file": "agents/orchestrator/execution-engine.md",
+        "specializations": ["Request Analysis", "Agent Coordination", "Workflow Management", "Quality Assurance", "Output Synthesis", "Project Adaptation"],
+        "technologies": ["Multi-Agent Systems", "Workflow Orchestration", "Quality Gates", "Communication Protocols", "Adaptive Intelligence"]
+      }
+    }
+  },
+  "shared_context": {
+    "project_summary": "shared-context/project-summary.md",
+    "architecture_overview": "shared-context/architecture-overview.md",
+    "api_contracts": "shared-context/api-contracts.md",
+    "coding_standards": "shared-context/coding-standards.md",
+    "tech_stack": "shared-context/tech-stack.md",
+    "security_checklist": "shared-context/security-checklist.md",
+    "project_detection": "shared-context/project-detection.md"
+  },
+  "project_types": {
+    "web_application": {
+      "description": "Web application (frontend, backend, or full-stack)",
+      "agents": ["orchestrator", "backend", "frontend", "cross", "project-resume"],
+      "detection_patterns": ["package.json", "requirements.txt", "composer.json", "Cargo.toml", "go.mod", "pom.xml", "build.gradle"]
+    },
+    "mobile_application": {
+      "description": "Mobile application (iOS, Android, or cross-platform)",
+      "agents": ["orchestrator", "frontend", "cross", "project-resume"],
+      "detection_patterns": ["android/", "ios/", "pubspec.yaml", "package.json", "react-native", "flutter", "xamarin"]
+    },
+    "desktop_application": {
+      "description": "Desktop application (Windows, macOS, Linux, or cross-platform)",
+      "agents": ["orchestrator", "frontend", "cross", "project-resume"],
+      "detection_patterns": ["electron", "tauri", "wails", "flutter desktop", "qt", "gtk", "winforms", "wpf"]
+    },
+    "api_service": {
+      "description": "Backend API service or microservice",
+      "agents": ["orchestrator", "backend", "cross", "project-resume"],
+      "detection_patterns": ["api/", "routes/", "controllers/", "endpoints/", "swagger", "openapi", "graphql"]
+    },
+    "data_science": {
+      "description": "Data science, ML, or analytics project",
+      "agents": ["orchestrator", "cross", "project-resume"],
+      "detection_patterns": ["jupyter", "notebooks/", "requirements.txt", "environment.yml", "Dockerfile", "pipeline/"]
+    },
+    "infrastructure": {
+      "description": "Infrastructure, DevOps, or deployment project",
+      "agents": ["orchestrator", "cross", "project-resume"],
+      "detection_patterns": ["terraform", "ansible", "docker", "kubernetes", "helm", "pulumi", "cloudformation"]
+    }
+  },
+  "adaptation_system": {
+    "project_detection": {
+      "enabled": true,
+      "auto_adapt": true,
+      "detection_methods": ["file_patterns", "dependency_analysis", "code_structure", "configuration_files"]
+    },
+    "technology_detection": {
+      "languages": ["javascript", "typescript", "python", "java", "csharp", "go", "rust", "php", "ruby", "swift", "kotlin", "dart"],
+      "frameworks": ["react", "vue", "angular", "svelte", "express", "django", "flask", "spring", "aspnet", "laravel", "rails"],
+      "databases": ["postgresql", "mysql", "mongodb", "redis", "sqlite", "oracle", "sqlserver", "cassandra", "elasticsearch"],
+      "build_tools": ["webpack", "vite", "rollup", "parcel", "esbuild", "gulp", "grunt", "maven", "gradle", "cargo", "npm", "yarn"]
+    },
+    "workflow_adaptation": {
+      "enabled": true,
+      "adaptation_triggers": ["project_type_change", "technology_stack_change", "new_dependencies", "configuration_update"]
+    }
+  }
+}

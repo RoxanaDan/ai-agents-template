@@ -1,0 +1,64 @@
+{
+  "quality_gates": {
+    "input_validation": {
+      "required_fields": ["request_type", "complexity", "agents"],
+      "format_check": "json_syntax",
+      "content_check": "non_empty_strings"
+    },
+    "output_validation": {
+      "code_validation": {
+        "syntax_check": "basic_javascript",
+        "format_check": "proper_indentation",
+        "structure_check": "valid_jsx_components"
+      },
+      "documentation_validation": {
+        "format_check": "markdown_syntax",
+        "completeness_check": "required_sections",
+        "clarity_check": "clear_instructions"
+      },
+      "json_validation": {
+        "syntax_check": "valid_json",
+        "schema_check": "required_fields_present"
+      }
+    },
+    "context_validation": {
+      "project_summary_exists": true,
+      "project_summary_current": "last_updated_within_24h",
+      "required_sections": ["tech_stack", "architecture", "dependencies"]
+    },
+    "error_handling": {
+      "max_retries": 2,
+      "retry_delay": "immediate",
+      "fallback_action": "manual_review",
+      "error_logging": true
+    },
+    "performance_limits": {
+      "max_execution_time": "5_minutes",
+      "max_agents_per_request": 4,
+      "max_workflow_steps": 6
+    }
+  },
+  "validation_rules": {
+    "code_output": {
+      "must_include": ["imports", "component_definition", "export"],
+      "must_not_include": ["console.log", "debugger", "TODO"],
+      "format_requirements": ["proper_indentation", "consistent_quotes"]
+    },
+    "api_output": {
+      "must_include": ["endpoint_definition", "validation", "error_handling"],
+      "must_not_include": ["hardcoded_values", "insecure_patterns"],
+      "format_requirements": ["proper_http_methods", "status_codes"]
+    },
+    "documentation_output": {
+      "must_include": ["description", "implementation_steps", "examples"],
+      "must_not_include": ["placeholder_text", "incomplete_sections"],
+      "format_requirements": ["markdown_syntax", "clear_headings"]
+    }
+  },
+  "quality_thresholds": {
+    "minimum_success_rate": 0.85,
+    "maximum_error_rate": 0.15,
+    "response_time_limit": 300,
+    "output_completeness": 0.90
+  }
+}

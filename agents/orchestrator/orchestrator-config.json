@@ -1,0 +1,290 @@
+{
+  "orchestrator": {
+    "name": "Project Orchestrator Agent",
+    "description": "Central coordinator for multi-agent system, responsible for request analysis, agent selection, workflow management, and output synthesis",
+    "version": "1.0.0",
+    "capabilities": [
+      "Request Analysis",
+      "Agent Coordination", 
+      "Workflow Management",
+      "Quality Assurance",
+      "Output Synthesis",
+      "Error Handling",
+      "Learning & Adaptation"
+    ]
+  },
+  "routing_rules": {
+    "request_types": {
+      "feature_development": {
+        "description": "New feature implementation requests",
+        "primary_agents": ["frontend:code", "backend:api", "cross:review"],
+        "workflow": "new_feature_development",
+        "complexity_threshold": "medium"
+      },
+      "bug_fix": {
+        "description": "Bug identification and fixing",
+        "primary_agents": ["project-resume:analysis", "cross:review", "frontend:code"],
+        "workflow": "bug_fix_workflow", 
+        "complexity_threshold": "low"
+      },
+      "performance_optimization": {
+        "description": "Performance improvement requests",
+        "primary_agents": ["cross:performance", "frontend:code", "backend:api"],
+        "workflow": "performance_optimization",
+        "complexity_threshold": "high"
+      },
+      "security_hardening": {
+        "description": "Security improvement requests",
+        "primary_agents": ["backend:auth-security", "cross:review", "cross:devops"],
+        "workflow": "security_hardening",
+        "complexity_threshold": "high"
+      },
+      "code_refactoring": {
+        "description": "Code improvement and refactoring",
+        "primary_agents": ["cross:review", "frontend:code", "backend:api"],
+        "workflow": "code_refactoring",
+        "complexity_threshold": "medium"
+      },
+      "project_analysis": {
+        "description": "Project analysis and documentation",
+        "primary_agents": ["project-resume:analysis"],
+        "workflow": "project_analysis",
+        "complexity_threshold": "low"
+      },
+      "deployment": {
+        "description": "Deployment and DevOps tasks",
+        "primary_agents": ["cross:devops", "cross:performance"],
+        "workflow": "deployment_workflow",
+        "complexity_threshold": "medium"
+      },
+      "testing": {
+        "description": "Testing implementation and improvement",
+        "primary_agents": ["frontend:testing", "cross:review"],
+        "workflow": "testing_workflow",
+        "complexity_threshold": "medium"
+      }
+    },
+    "complexity_levels": {
+      "low": {
+        "max_agents": 2,
+        "estimated_time": "15-30 minutes",
+        "requires_approval": false
+      },
+      "medium": {
+        "max_agents": 4,
+        "estimated_time": "1-3 hours", 
+        "requires_approval": true
+      },
+      "high": {
+        "max_agents": 6,
+        "estimated_time": "4-8 hours",
+        "requires_approval": true
+      }
+    }
+  },
+  "agent_capabilities": {
+    "frontend:code": {
+      "strengths": ["React components", "State management", "UI logic"],
+      "limitations": ["Backend logic", "Database operations"],
+      "dependencies": ["project-resume:analysis"]
+    },
+    "frontend:styling": {
+      "strengths": ["CSS", "Responsive design", "UI/UX"],
+      "limitations": ["JavaScript logic", "Backend integration"],
+      "dependencies": ["frontend:code"]
+    },
+    "frontend:testing": {
+      "strengths": ["Unit tests", "Integration tests", "E2E tests"],
+      "limitations": ["Backend testing", "Performance testing"],
+      "dependencies": ["frontend:code", "cross:review"]
+    },
+    "frontend:ui-ux": {
+      "strengths": ["Design systems", "User experience", "Accessibility"],
+      "limitations": ["Implementation", "Backend logic"],
+      "dependencies": ["frontend:code", "frontend:styling"]
+    },
+    "backend:api": {
+      "strengths": ["REST APIs", "GraphQL", "API design"],
+      "limitations": ["Frontend logic", "UI components"],
+      "dependencies": ["project-resume:analysis"]
+    },
+    "backend:auth-security": {
+      "strengths": ["Authentication", "Authorization", "Security"],
+      "limitations": ["UI implementation", "Business logic"],
+      "dependencies": ["backend:api"]
+    },
+    "backend:database": {
+      "strengths": ["Database design", "Queries", "Migrations"],
+      "limitations": ["API implementation", "Frontend logic"],
+      "dependencies": ["backend:api"]
+    },
+    "cross:data": {
+      "strengths": ["Data processing", "Analytics", "ETL"],
+      "limitations": ["UI implementation", "Real-time features"],
+      "dependencies": ["backend:database"]
+    },
+    "cross:devops": {
+      "strengths": ["Deployment", "CI/CD", "Infrastructure"],
+      "limitations": ["Application logic", "UI development"],
+      "dependencies": ["project-resume:analysis"]
+    },
+    "cross:documentation": {
+      "strengths": ["Technical docs", "API docs", "User guides"],
+      "limitations": ["Implementation", "Code changes"],
+      "dependencies": ["project-resume:analysis"]
+    },
+    "cross:performance": {
+      "strengths": ["Performance optimization", "Monitoring", "Caching"],
+      "limitations": ["UI design", "Business logic"],
+      "dependencies": ["frontend:code", "backend:api"]
+    },
+    "cross:review": {
+      "strengths": ["Code review", "Quality assurance", "Best practices"],
+      "limitations": ["Implementation", "Specific domain knowledge"],
+      "dependencies": []
+    },
+    "project-resume:analysis": {
+      "strengths": ["Project analysis", "Architecture review", "Health assessment"],
+      "limitations": ["Implementation", "Specific technical tasks"],
+      "dependencies": []
+    }
+  },
+  "workflow_templates": {
+    "new_feature_development": {
+      "steps": [
+        {
+          "step": 1,
+          "agent": "project-resume:analysis",
+          "command": "analyze-project-structure",
+          "description": "Analyze current project state"
+        },
+        {
+          "step": 2,
+          "agent": "backend:api",
+          "command": "create-rest-endpoint",
+          "description": "Create backend API endpoints"
+        },
+        {
+          "step": 3,
+          "agent": "frontend:code",
+          "command": "create-react-component",
+          "description": "Create frontend components"
+        },
+        {
+          "step": 4,
+          "agent": "frontend:testing",
+          "command": "create-unit-tests",
+          "description": "Add tests for new components"
+        },
+        {
+          "step": 5,
+          "agent": "cross:review",
+          "command": "conduct-code-review",
+          "description": "Review implementation"
+        }
+      ]
+    },
+    "bug_fix_workflow": {
+      "steps": [
+        {
+          "step": 1,
+          "agent": "project-resume:analysis",
+          "command": "identify-bug-density",
+          "description": "Analyze bug patterns"
+        },
+        {
+          "step": 2,
+          "agent": "cross:review",
+          "command": "conduct-code-review",
+          "description": "Review problematic code"
+        },
+        {
+          "step": 3,
+          "agent": "frontend:code",
+          "command": "refactor-component",
+          "description": "Fix frontend issues"
+        },
+        {
+          "step": 4,
+          "agent": "backend:api",
+          "command": "update-rest-endpoint",
+          "description": "Fix backend issues"
+        },
+        {
+          "step": 5,
+          "agent": "cross:review",
+          "command": "validate-fix",
+          "description": "Validate bug fix"
+        }
+      ]
+    },
+    "performance_optimization": {
+      "steps": [
+        {
+          "step": 1,
+          "agent": "cross:performance",
+          "command": "conduct-performance-audit",
+          "description": "Analyze performance bottlenecks"
+        },
+        {
+          "step": 2,
+          "agent": "frontend:code",
+          "command": "optimize-bundle-size",
+          "description": "Optimize frontend performance"
+        },
+        {
+          "step": 3,
+          "agent": "backend:api",
+          "command": "optimize-api-responses",
+          "description": "Optimize backend performance"
+        },
+        {
+          "step": 4,
+          "agent": "cross:devops",
+          "command": "implement-cdn",
+          "description": "Implement infrastructure optimizations"
+        },
+        {
+          "step": 5,
+          "agent": "cross:performance",
+          "command": "validate-improvements",
+          "description": "Validate performance improvements"
+        }
+      ]
+    }
+  },
+  "quality_gates": {
+    "code_quality": {
+      "eslint_errors": 0,
+      "test_coverage": 80,
+      "complexity_threshold": 10
+    },
+    "security": {
+      "vulnerability_scan": "pass",
+      "dependency_check": "pass",
+      "security_headers": "implemented"
+    },
+    "performance": {
+      "bundle_size_limit": "2MB",
+      "load_time_threshold": "3s",
+      "api_response_time": "500ms"
+    }
+  },
+  "communication_protocols": {
+    "agent_handoff": {
+      "format": "structured_json",
+      "required_fields": ["task_id", "agent_from", "agent_to", "context", "output"],
+      "validation": "required"
+    },
+    "error_reporting": {
+      "format": "standardized_error",
+      "required_fields": ["error_type", "agent", "task_id", "description", "suggestions"],
+      "escalation_threshold": "high"
+    },
+    "progress_updates": {
+      "frequency": "per_step",
+      "format": "progress_summary",
+      "required_fields": ["step", "status", "progress_percentage", "next_steps"]
+    }
+  }
+}

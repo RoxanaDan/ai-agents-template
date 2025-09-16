@@ -1,0 +1,98 @@
+{
+  "simple_routing": {
+    "ui_task": {
+      "description": "User interface related tasks",
+      "agents": ["frontend:code", "frontend:styling"],
+      "complexity": "low",
+      "workflow": "ui_development"
+    },
+    "api_task": {
+      "description": "API and backend related tasks", 
+      "agents": ["backend:api", "cross:review"],
+      "complexity": "medium",
+      "workflow": "api_development"
+    },
+    "bug_fix": {
+      "description": "Bug identification and fixing",
+      "agents": ["project-resume:analysis", "cross:review"],
+      "complexity": "low",
+      "workflow": "bug_fix"
+    },
+    "performance": {
+      "description": "Performance optimization tasks",
+      "agents": ["cross:performance", "cross:review"],
+      "complexity": "high", 
+      "workflow": "performance_optimization"
+    },
+    "security": {
+      "description": "Security related tasks",
+      "agents": ["backend:auth-security", "cross:review"],
+      "complexity": "high",
+      "workflow": "security_hardening"
+    },
+    "analysis": {
+      "description": "Project analysis and documentation",
+      "agents": ["project-resume:analysis"],
+      "complexity": "low",
+      "workflow": "project_analysis"
+    }
+  },
+  "agent_capabilities": {
+    "frontend:code": {
+      "commands": ["create-react-component", "refactor-component", "add-state-management"],
+      "output_format": "code_with_explanation"
+    },
+    "frontend:styling": {
+      "commands": ["add-responsive-design", "implement-styling", "optimize-css"],
+      "output_format": "css_with_explanation"
+    },
+    "backend:api": {
+      "commands": ["create-rest-endpoint", "update-api", "add-validation"],
+      "output_format": "code_with_explanation"
+    },
+    "backend:auth-security": {
+      "commands": ["implement-auth", "add-security", "validate-security"],
+      "output_format": "code_with_explanation"
+    },
+    "cross:review": {
+      "commands": ["conduct-code-review", "validate-implementation", "check-quality"],
+      "output_format": "review_report"
+    },
+    "cross:performance": {
+      "commands": ["analyze-performance", "optimize-bundle", "add-monitoring"],
+      "output_format": "optimization_report"
+    },
+    "project-resume:analysis": {
+      "commands": ["analyze-project", "assess-quality", "generate-summary"],
+      "output_format": "analysis_report"
+    }
+  },
+  "workflow_templates": {
+    "ui_development": [
+      "frontend:code:create-react-component",
+      "frontend:styling:add-responsive-design", 
+      "cross:review:conduct-code-review"
+    ],
+    "api_development": [
+      "backend:api:create-rest-endpoint",
+      "cross:review:validate-implementation"
+    ],
+    "bug_fix": [
+      "project-resume:analysis:analyze-project",
+      "cross:review:conduct-code-review",
+      "frontend:code:refactor-component"
+    ],
+    "performance_optimization": [
+      "cross:performance:analyze-performance",
+      "cross:performance:optimize-bundle",
+      "cross:review:check-quality"
+    ],
+    "security_hardening": [
+      "backend:auth-security:implement-auth",
+      "cross:review:validate-security"
+    ],
+    "project_analysis": [
+      "project-resume:analysis:generate-summary"
+    ]
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "workflows": {
+    "new_feature_development": {
+      "name": "New Feature Development",
+      "description": "Complete workflow for implementing a new feature from planning to deployment",
+      "phases": [
+        {
+          "name": "Planning & Analysis",
+          "agents": ["project-resume"],
+          "commands": [
+            "analyze-project-structure",
+            "assess-project-health",
+            "identify-main-features",
+            "detect-technology-stack"
+          ],
+          "outputs": ["Feature requirements", "Technical constraints", "Integration points", "Technology recommendations"]
+        },
+        {
+          "name": "Backend Development",
+          "agents": ["backend"],
+          "commands": [
+            "create-api-endpoint",
+            "add-request-validation",
+            "implement-data-layer",
+            "add-api-documentation"
+          ],
+          "outputs": ["API endpoints", "Database changes", "API documentation", "Backend implementation"]
+        },
+        {
+          "name": "Frontend Development",
+          "agents": ["frontend"],
+          "commands": [
+            "create-ui-component",
+            "add-component-props",
+            "implement-state-management",
+            "add-responsive-design"
+          ],
+          "outputs": ["UI components", "State management", "Responsive layouts", "Frontend implementation"]
+        },
+        {
+          "name": "Testing & Quality",
+          "agents": ["frontend", "cross"],
+          "commands": [
+            "create-unit-tests",
+            "add-integration-tests",
+            "conduct-code-review",
+            "validate-test-coverage"
+          ],
+          "outputs": ["Test suite", "Code review feedback", "Quality metrics", "Test coverage report"]
+        },
+        {
+          "name": "Deployment & Monitoring",
+          "agents": ["cross"],
+          "commands": [
+            "setup-deployment-strategy",
+            "add-performance-monitoring",
+            "implement-health-checks"
+          ],
+          "outputs": ["Deployment pipeline", "Monitoring setup", "Health checks", "Deployment documentation"]
+        }
+      ]
+    },
+    "bug_fix_workflow": {
+      "name": "Bug Fix Workflow",
+      "description": "Systematic approach to identifying, fixing, and preventing bugs",
+      "phases": [
+        {
+          "name": "Bug Analysis",
+          "agents": ["project-resume", "cross"],
+          "commands": [
+            "identify-bug-density",
+            "analyze-project-health",
+            "conduct-code-review",
+            "detect-root-cause"
+          ],
+          "outputs": ["Bug report", "Root cause analysis", "Impact assessment", "Fix recommendations"]
+        },
+        {
+          "name": "Fix Implementation",
+          "agents": ["backend", "frontend"],
+          "commands": [
+            "refactor-affected-code",
+            "update-implementation",
+            "add-error-handling",
+            "implement-input-validation"
+          ],
+          "outputs": ["Code fixes", "Error handling", "Validation rules", "Improved robustness"]
+        },
+        {
+          "name": "Testing & Validation",
+          "agents": ["frontend", "cross"],
+          "commands": [
+            "create-unit-tests",
+            "add-integration-tests",
+            "validate-test-coverage",
+            "conduct-security-audit"
+          ],
+          "outputs": ["Test cases", "Security validation", "Quality assurance", "Regression tests"]
+        },
+        {
+          "name": "Prevention Measures",
+          "agents": ["cross"],
+          "commands": [
+            "add-monitoring",
+            "implement-logging",
+            "create-prevention-guidelines"
+          ],
+          "outputs": ["Monitoring alerts", "Logging setup", "Prevention guidelines", "Best practices"]
+        }
+      ]
+    },
+    "performance_optimization": {
+      "name": "Performance Optimization",
+      "description": "Comprehensive performance improvement workflow",
+      "phases": [
+        {
+          "name": "Performance Analysis",
+          "agents": ["cross"],
+          "commands": [
+            "conduct-performance-audit",
+            "analyze-bottlenecks",
+            "measure-resource-usage",
+            "assess-scalability"
+          ],
+          "outputs": ["Performance baseline", "Bottleneck identification", "Metrics report", "Optimization targets"]
+        },
+        {
+          "name": "Frontend Optimization",
+          "agents": ["frontend"],
+          "commands": [
+            "optimize-assets",
+            "implement-code-splitting",
+            "add-caching-strategies",
+            "optimize-rendering"
+          ],
+          "outputs": ["Optimized assets", "Lazy loading", "Caching implementation", "Performance improvements"]
+        },
+        {
+          "name": "Backend Optimization",
+          "agents": ["backend"],
+          "commands": [
+            "optimize-database-queries",
+            "implement-caching-layer",
+            "add-connection-pooling",
+            "optimize-api-responses"
+          ],
+          "outputs": ["Query optimization", "Caching strategy", "Connection management", "API improvements"]
+        },
+        {
+          "name": "Infrastructure Optimization",
+          "agents": ["cross"],
+          "commands": [
+            "implement-cdn",
+            "add-compression",
+            "setup-load-balancing",
+            "add-performance-monitoring"
+          ],
+          "outputs": ["CDN setup", "Compression config", "Load balancing", "Monitoring dashboard"]
+        },
+        {
+          "name": "Validation & Monitoring",
+          "agents": ["cross"],
+          "commands": [
+            "add-performance-testing",
+            "create-performance-baseline",
+            "setup-performance-alerts"
+          ],
+          "outputs": ["Performance tests", "Baseline metrics", "Alert configuration", "Monitoring reports"]
+        }
+      ]
+    },
+    "security_hardening": {
+      "name": "Security Hardening",
+      "description": "Comprehensive security improvement and hardening workflow",
+      "phases": [
+        {
+          "name": "Security Assessment",
+          "agents": ["backend", "cross"],
+          "commands": [
+            "implement-security-audit",
+            "review-security-vulnerabilities",
+            "assess-security-posture",
+            "identify-security-issues"
+          ],
+          "outputs": ["Security audit report", "Vulnerability list", "Risk assessment", "Security recommendations"]
+        },
+        {
+          "name": "Authentication & Authorization",
+          "agents": ["backend"],
+          "commands": [
+            "implement-authentication",
+            "add-authorization-system",
+            "implement-access-control",
+            "add-permission-system"
+          ],
+          "outputs": ["Auth implementation", "Access control", "Permission system", "Security policies"]
+        },
+        {
+          "name": "Data Protection",
+          "agents": ["backend", "cross"],
+          "commands": [
+            "implement-encryption",
+            "add-data-protection",
+            "implement-data-masking",
+            "add-input-sanitization"
+          ],
+          "outputs": ["Encryption setup", "Data protection", "Input validation", "Privacy compliance"]
+        },
+        {
+          "name": "Infrastructure Security",
+          "agents": ["cross"],
+          "commands": [
+            "add-security-headers",
+            "implement-csrf-protection",
+            "setup-secrets-management",
+            "add-cors-configuration"
+          ],
+          "outputs": ["Security headers", "CSRF protection", "Secrets management", "CORS config"]
+        },
+        {
+          "name": "Monitoring & Compliance",
+          "agents": ["cross"],
+          "commands": [
+            "add-audit-logging",
+            "setup-security-monitoring",
+            "implement-compliance-checks",
+            "create-security-guidelines"
+          ],
+          "outputs": ["Audit logs", "Security monitoring", "Compliance checks", "Security guidelines"]
+        }
+      ]
+    },
+    "technology_migration": {
+      "name": "Technology Migration",
+      "description": "Workflow for migrating between technologies or frameworks",
+      "phases": [
+        {
+          "name": "Migration Planning",
+          "agents": ["project-resume"],
+          "commands": [
+            "analyze-project-structure",
+            "assess-project-health",
+            "identify-current-tech-stack",
+            "create-migration-roadmap"
+          ],
+          "outputs": ["Migration plan", "Risk assessment", "Timeline", "Resource requirements"]
+        },
+        {
+          "name": "Preparation",
+          "agents": ["cross"],
+          "commands": [
+            "create-backup-strategy",
+            "setup-testing-environment",
+            "create-rollback-plan",
+            "document-current-state"
+          ],
+          "outputs": ["Backup strategy", "Test environment", "Rollback plan", "Current state documentation"]
+        },
+        {
+          "name": "Incremental Migration",
+          "agents": ["backend", "frontend"],
+          "commands": [
+            "migrate-components",
+            "update-dependencies",
+            "refactor-code",
+            "update-tests"
+          ],
+          "outputs": ["Migrated components", "Updated dependencies", "Refactored code", "Updated tests"]
+        },
+        {
+          "name": "Validation & Testing",
+          "agents": ["frontend", "cross"],
+          "commands": [
+            "create-migration-tests",
+            "conduct-performance-testing",
+            "validate-functionality",
+            "conduct-security-audit"
+          ],
+          "outputs": ["Migration tests", "Performance validation", "Functionality checks", "Security audit"]
+        },
+        {
+          "name": "Deployment & Cleanup",
+          "agents": ["cross"],
+          "commands": [
+            "deploy-migrated-version",
+            "cleanup-old-code",
+            "update-documentation",
+            "monitor-migration-success"
+          ],
+          "outputs": ["Deployed version", "Code cleanup", "Updated docs", "Success metrics"]
+        }
+      ]
+    },
+    "code_refactoring": {
+      "name": "Code Refactoring",
+      "description": "Systematic code improvement and refactoring workflow",
+      "phases": [
+        {
+          "name": "Code Analysis",
+          "agents": ["project-resume", "cross"],
+          "commands": [
+            "analyze-code-quality",
+            "identify-code-smells",
+            "assess-technical-debt",
+            "conduct-code-review"
+          ],
+          "outputs": ["Code quality report", "Smell identification", "Debt assessment", "Review feedback"]
+        },
+        {
+          "name": "Refactoring Planning",
+          "agents": ["cross"],
+          "commands": [
+            "create-refactoring-plan",
+            "prioritize-improvements",
+            "assess-refactoring-risks",
+            "create-testing-strategy"
+          ],
+          "outputs": ["Refactoring plan", "Priority list", "Risk assessment", "Testing strategy"]
+        },
+        {
+          "name": "Implementation",
+          "agents": ["backend", "frontend"],
+          "commands": [
+            "refactor-components",
+            "extract-methods",
+            "simplify-conditions",
+            "improve-naming"
+          ],
+          "outputs": ["Refactored code", "Improved structure", "Better naming", "Cleaner logic"]
+        },
+        {
+          "name": "Validation",
+          "agents": ["frontend", "cross"],
+          "commands": [
+            "run-existing-tests",
+            "add-refactoring-tests",
+            "validate-functionality",
+            "check-performance-impact"
+          ],
+          "outputs": ["Test results", "New tests", "Functionality validation", "Performance check"]
+        }
+      ]
+    },
+    "project_initialization": {
+      "name": "Project Initialization",
+      "description": "Workflow for setting up a new project with appropriate technology stack",
+      "phases": [
+        {
+          "name": "Project Analysis",
+          "agents": ["project-resume"],
+          "commands": [
+            "analyze-requirements",
+            "identify-project-type",
+            "recommend-technology-stack",
+            "create-project-structure"
+          ],
+          "outputs": ["Project requirements", "Technology recommendations", "Project structure", "Initial configuration"]
+        },
+        {
+          "name": "Technology Setup",
+          "agents": ["backend", "frontend", "cross"],
+          "commands": [
+            "setup-development-environment",
+            "configure-build-tools",
+            "setup-testing-framework",
+            "configure-deployment"
+          ],
+          "outputs": ["Development environment", "Build configuration", "Testing setup", "Deployment configuration"]
+        },
+        {
+          "name": "Initial Implementation",
+          "agents": ["backend", "frontend"],
+          "commands": [
+            "create-basic-structure",
+            "implement-core-features",
+            "add-basic-testing",
+            "setup-documentation"
+          ],
+          "outputs": ["Basic project structure", "Core features", "Initial tests", "Documentation"]
+        },
+        {
+          "name": "Quality Assurance",
+          "agents": ["cross"],
+          "commands": [
+            "setup-code-quality-tools",
+            "configure-linting",
+            "setup-formatting",
+            "create-guidelines"
+          ],
+          "outputs": ["Quality tools", "Linting configuration", "Formatting rules", "Development guidelines"]
+        }
+      ]
+    }
+  },
+  "quick_workflows": {
+    "hotfix": {
+      "name": "Hotfix",
+      "description": "Quick fix for critical production issues",
+      "steps": [
+        "cross:review:identify-critical-issue",
+        "backend:api:update-implementation",
+        "frontend:code:fix-component",
+        "cross:review:validate-fix",
+        "cross:devops:deploy-hotfix"
+      ]
+    },
+    "dependency_update": {
+      "name": "Dependency Update",
+      "description": "Update project dependencies safely",
+      "steps": [
+        "project-resume:analyze-dependencies",
+        "cross:review:assess-update-impact",
+        "backend:database:run-migrations",
+        "frontend:testing:run-test-suite",
+        "cross:devops:deploy-update"
+      ]
+    },
+    "feature_toggle": {
+      "name": "Feature Toggle",
+      "description": "Implement feature flag for gradual rollout",
+      "steps": [
+        "backend:api:add-feature-flag",
+        "frontend:code:add-conditional-rendering",
+        "cross:devops:configure-deployment",
+        "cross:performance:monitor-feature-usage"
+      ]
+    },
+    "tech_stack_detection": {
+      "name": "Technology Stack Detection",
+      "description": "Automatically detect and adapt to project technology stack",
+      "steps": [
+        "project-resume:detect-project-type",
+        "project-resume:analyze-dependencies",
+        "project-resume:identify-frameworks",
+        "orchestrator:adapt-workflows",
+        "orchestrator:update-agent-context"
+      ]
+    }
+  },
+  "adaptation_rules": {
+    "project_detection": {
+      "web_application": {
+        "triggers": ["package.json", "requirements.txt", "composer.json", "Cargo.toml"],
+        "workflow_adaptations": {
+          "frontend": "enable_frontend_agents",
+          "backend": "enable_backend_agents",
+          "database": "enable_database_agent"
+        }
+      },
+      "mobile_application": {
+        "triggers": ["android/", "ios/", "pubspec.yaml", "react-native"],
+        "workflow_adaptations": {
+          "frontend": "enable_mobile_frontend_agents",
+          "backend": "enable_api_agents"
+        }
+      },
+      "api_service": {
+        "triggers": ["api/", "routes/", "controllers/", "swagger"],
+        "workflow_adaptations": {
+          "backend": "enable_api_agents",
+          "database": "enable_database_agent"
+        }
+      }
+    },
+    "technology_adaptation": {
+      "react": {
+        "frontend_commands": ["create-react-component", "add-hooks", "implement-context"],
+        "testing_commands": ["create-react-tests", "setup-testing-library"]
+      },
+      "vue": {
+        "frontend_commands": ["create-vue-component", "add-composition-api", "implement-pinia"],
+        "testing_commands": ["create-vue-tests", "setup-vitest"]
+      },
+      "angular": {
+        "frontend_commands": ["create-angular-component", "add-services", "implement-routing"],
+        "testing_commands": ["create-angular-tests", "setup-jasmine"]
+      },
+      "nodejs": {
+        "backend_commands": ["create-express-route", "add-middleware", "implement-auth"],
+        "testing_commands": ["create-node-tests", "setup-jest"]
+      },
+      "python": {
+        "backend_commands": ["create-flask-route", "add-django-view", "implement-fastapi"],
+        "testing_commands": ["create-python-tests", "setup-pytest"]
+      }
+    }
+  }
+}
